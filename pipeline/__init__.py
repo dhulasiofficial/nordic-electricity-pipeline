@@ -1,0 +1,1 @@
+"""Nordic electricity data pipeline."""
